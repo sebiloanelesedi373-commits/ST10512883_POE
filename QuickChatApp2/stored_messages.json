@@ -1,0 +1,25 @@
+{
+  "storedMessages": [
+    {
+      "recipient": "+27838884567",
+      "message": "Where are you? You are late! I have asked you to be on time.",
+      "hash": "35:Where are ",
+      "messageId": "7087760063",
+      "timestamp": "2026-06-10 22:06:53"
+    },
+    {
+      "recipient": "+27838884567",
+      "message": "Ok, I am leaving without you.",
+      "hash": "A0:Ok, I am l",
+      "messageId": "1871576364",
+      "timestamp": "2026-06-10 22:06:53"
+    },
+    {
+      "recipient": "+27614281497",
+      "message": "hii lerato",
+      "hash": "7B:hii lerato",
+      "messageId": "6014781823",
+      "timestamp": "2026-06-10 22:08:38"
+    }
+  ]
+}
